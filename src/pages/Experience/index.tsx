@@ -78,16 +78,7 @@ function Experience() {
                 {/* Introduction */}
                 <section className="px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24 lg:px-16">
                     <div className="mx-auto max-w-7xl">
-                        <div className="grid gap-8 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-                            <motion.p
-                                initial={{ opacity: 0, y: 15 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                transition={{ duration: 0.6 }}
-                                className="text-sm tracking-[0.18em] text-muted uppercase"
-                            >
-                                04 / EXPERIENCE &amp; LEADERSHIP
-                            </motion.p>
-
+                        <div className="grid gap-8 md:gap-16">
                             <div>
                                 <motion.h1
                                     initial={{ opacity: 0, y: 20 }}

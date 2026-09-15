@@ -46,11 +46,7 @@ function FeaturedWork() {
       <div className="mx-auto max-w-7xl">
 
         {/* Heading */}
-        <div className="grid gap-8 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-          <p className="text-sm tracking-[0.18em] text-muted uppercase">
-            03 / Selected work
-          </p>
-
+        <div className="grid gap-8 md:gap-16">
           <div>
             <motion.h2
               initial={{ opacity: 0, y: 20 }}

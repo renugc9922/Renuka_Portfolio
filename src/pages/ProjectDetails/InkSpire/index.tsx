@@ -43,11 +43,7 @@ function InkSpire() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-sm uppercase tracking-[0.18em] text-muted">
-              04 / AI PROJECT
-            </p>
-
-            <div className="mt-6 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+            <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
               <div>
                 <h1 className="font-display text-5xl leading-[0.95] text-charcoal md:text-7xl lg:text-8xl">
                   Ink-Spire
@@ -118,13 +114,7 @@ function InkSpire() {
 
       {/* Overview */}
       <section className="border-t border-line px-6 py-16 md:px-10 md:py-24 lg:px-16">
-        <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-[180px_1fr]">
-          <div>
-            <p className="text-sm uppercase tracking-[0.18em] text-muted">
-              01 / OVERVIEW
-            </p>
-          </div>
-
+        <div className="mx-auto grid max-w-7xl gap-10">
           <div className="max-w-3xl">
             <h2 className="font-display text-4xl leading-tight text-charcoal md:text-5xl">
               What if writing could feel like a conversation?
@@ -149,13 +139,7 @@ function InkSpire() {
       {/* Features */}
       <section className="border-t border-line bg-cream/50 px-6 py-16 md:px-10 md:py-24 lg:px-16">
         <div className="mx-auto max-w-7xl">
-          <div className="grid gap-10 md:grid-cols-[180px_1fr]">
-            <div>
-              <p className="text-sm uppercase tracking-[0.18em] text-muted">
-                02 / WHAT IT DOES
-              </p>
-            </div>
-
+          <div className="grid gap-10">
             <div className="grid gap-6 md:grid-cols-2">
               {features.map((feature, index) => (
                 <motion.article
@@ -187,13 +171,7 @@ function InkSpire() {
       {/* Inside Ink-Spire */}
       <section className="px-6 py-16 md:px-10 md:py-24 lg:px-16">
         <div className="mx-auto max-w-7xl">
-          <div className="grid gap-10 md:grid-cols-[180px_1fr]">
-            <div>
-              <p className="text-sm uppercase tracking-[0.18em] text-muted">
-                03 / INSIDE INK-SPIRE
-              </p>
-            </div>
-
+          <div className="grid gap-10">
             <div>
               <h2 className="font-display text-4xl text-charcoal md:text-5xl">
                 From idea to story.
@@ -259,13 +237,7 @@ function InkSpire() {
 
       {/* Technology */}
       <section className="border-t border-line bg-cream/50 px-6 py-16 md:px-10 md:py-24 lg:px-16">
-        <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-[180px_1fr]">
-          <div>
-            <p className="text-sm uppercase tracking-[0.18em] text-muted">
-              04 / TECHNOLOGY
-            </p>
-          </div>
-
+        <div className="mx-auto grid max-w-7xl gap-10">
           <div className="grid gap-6 md:grid-cols-2">
             <div className="rounded-[1.5rem] border border-charcoal/10 bg-ivory p-7">
               <p className="text-xs uppercase tracking-[0.14em] text-muted">
@@ -325,11 +297,7 @@ function InkSpire() {
       {/* Explore */}
       <section className="px-6 py-16 md:px-10 md:py-24 lg:px-16">
         <div className="mx-auto max-w-7xl rounded-[2rem] bg-charcoal px-7 py-10 text-ivory md:px-12 md:py-14">
-          <p className="text-sm uppercase tracking-[0.18em] text-ivory/60">
-            05 / EXPLORE
-          </p>
-
-          <div className="mt-6 flex flex-col justify-between gap-8 md:flex-row md:items-end">
+          <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
             <div>
               <h2 className="font-display text-4xl md:text-5xl">
                 Read the story behind the build.

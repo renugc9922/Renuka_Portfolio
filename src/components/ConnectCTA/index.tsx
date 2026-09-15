@@ -11,11 +11,7 @@ function ConnectCTA() {
         transition={{ duration: 0.7 }}
         className="mx-auto max-w-7xl rounded-[2rem] bg-cream px-8 py-16 text-center md:px-16 md:py-20"
       >
-        <p className="text-sm tracking-[0.18em] text-muted uppercase">
-          06 / Let's connect
-        </p>
-
-        <h2 className="mx-auto mt-5 max-w-3xl font-display text-4xl leading-tight text-charcoal md:text-6xl">
+        <h2 className="mx-auto max-w-3xl font-display text-4xl leading-tight text-charcoal md:text-6xl">
           Have an idea, opportunity, or just want to say hello?
         </h2>
 

@@ -68,14 +68,6 @@ function Hero() {
         <div>
           <motion.p
             variants={reveal}
-            transition={{ duration: 0.55, delay: 0.15, ease }}
-            className="mb-5 text-sm tracking-[0.18em] text-muted uppercase"
-          >
-            01 / HELLO
-          </motion.p>
-
-          <motion.p
-            variants={reveal}
             transition={{ duration: 0.6, delay: 0.3, ease }}
             className="mb-4 font-display text-2xl text-charcoal md:text-3xl"
           >

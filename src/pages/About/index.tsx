@@ -26,16 +26,7 @@ function About() {
             {/* Introduction */}
             <section className="px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24 lg:px-16">
                 <div className="mx-auto max-w-7xl">
-                    <div className="grid gap-8 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-                        <motion.p
-                            initial={{ opacity: 0, y: 15 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.6 }}
-                            className="text-sm tracking-[0.18em] text-muted uppercase"
-                        >
-                            03 / ABOUT ME
-                        </motion.p>
-
+                    <div className="grid gap-8 md:gap-16">
                         <div>
                             <motion.h1
                                 initial={{ opacity: 0, y: 20 }}
@@ -65,11 +56,7 @@ function About() {
 
             {/* Who I am */}
             <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
-                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr] md:gap-16">
-                    <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                        01 / WHO I AM
-                    </p>
-
+                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:gap-16">
                     <p className="max-w-3xl text-base leading-7 text-charcoal md:text-lg">
                         I&apos;m a final-year B.Tech student in Computer Science &amp; Engineering
                         (AI &amp; Data Science) at Shree Siddheshwar Women&apos;s College of
@@ -82,12 +69,8 @@ function About() {
 
             {/* What I am exploring */}
             <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
-                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr] md:gap-16">
+                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:gap-16">
                     <div>
-                        <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                            02 / WHAT I&apos;M EXPLORING
-                        </p>
-
                         <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
                             Areas I&apos;m currently working with and learning through projects.
                         </p>
@@ -111,11 +94,7 @@ function About() {
 
             {/* Beyond code */}
             <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
-                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr] md:gap-16">
-                    <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                        03 / BEYOND CODE
-                    </p>
-
+                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:gap-16">
                     <div>
                         <p className="max-w-2xl text-base leading-7 text-charcoal md:text-lg">
                             Away from code, I enjoy baking, painting, travelling, and
@@ -127,11 +106,7 @@ function About() {
 
             {/* Education */}
             <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
-                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr] md:gap-16">
-                    <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                        04 / EDUCATION
-                    </p>
-
+                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:gap-16">
                     <div>
                         <p className="text-xs tracking-[0.16em] text-muted uppercase">
                             B.Tech
@@ -152,11 +127,7 @@ function About() {
 
             {/* Currently */}
             <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
-                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr] md:gap-16">
-                    <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                        05 / CURRENTLY
-                    </p>
-
+                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:gap-16">
                     <ul className="max-w-3xl divide-y divide-line border-y border-line">
                         {currentFocus.map((item) => (
                             <li
@@ -172,11 +143,7 @@ function About() {
 
             {/* Let&apos;s connect */}
             <section className="px-6 pb-24 md:px-10 md:pb-32 lg:px-16">
-                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr] md:gap-16">
-                    <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                        06 / LET&apos;S CONNECT
-                    </p>
-
+                <div className="mx-auto grid max-w-7xl gap-10 border-t border-line pt-12 md:gap-16">
                     <div>
                         <p className="max-w-2xl text-base leading-7 text-charcoal md:text-lg">
                             I&apos;m always open to interesting projects, conversations, and

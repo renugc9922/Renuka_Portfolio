@@ -37,11 +37,7 @@ function Contact() {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.7 }}
                         >
-                            <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                                05 / LET&apos;S CONNECT
-                            </p>
-
-                            <h1 className="mt-6 max-w-xl font-display text-5xl leading-[1.05] tracking-tight text-charcoal md:text-7xl">
+                            <h1 className="max-w-xl font-display text-5xl leading-[1.05] tracking-tight text-charcoal md:text-7xl">
                                 Let&apos;s build something meaningful.
                             </h1>
 

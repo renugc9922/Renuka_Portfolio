@@ -24,20 +24,7 @@ function Skills() {
     <section className="px-6 py-20 md:px-10 md:py-28 lg:px-16">
       <div className="mx-auto max-w-7xl">
 
-        <div className="grid gap-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-
-          {/* Section Label */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <p className="text-sm tracking-[0.18em] text-muted uppercase">
-              04 / Skills
-            </p>
-          </motion.div>
-
+        <div className="grid gap-10 md:gap-16">
           {/* Skills */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}

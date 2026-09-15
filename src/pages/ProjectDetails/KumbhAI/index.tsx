@@ -88,16 +88,8 @@ function KumbhAI() {
         </div>
       </section>
 
-      {/* 01 / At a glance */}
       <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
-        <div className="mx-auto grid max-w-7xl gap-12 border-t border-line pt-12 md:grid-cols-[0.3fr_0.7fr]">
-
-          <div>
-            <p className="text-xs tracking-[0.18em] text-muted uppercase">
-              01 / At a glance
-            </p>
-          </div>
-
+        <div className="mx-auto grid max-w-7xl gap-12 border-t border-line pt-12">
           <div className="grid gap-10 sm:grid-cols-2">
 
             <div>
@@ -149,17 +141,11 @@ function KumbhAI() {
         </div>
       </section>
 
-      {/* 02 / What it does */}
       <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
         <div className="mx-auto max-w-7xl border-t border-line pt-12">
 
-          <div className="grid gap-10 md:grid-cols-[0.3fr_0.7fr]">
-
+          <div className="grid gap-10">
             <div>
-              <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                02 / What it does
-              </p>
-
               <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
                 Designed around the people moving through the gathering and
                 the teams responsible for keeping it safe.
@@ -227,18 +213,10 @@ function KumbhAI() {
         </div>
       </section>
 
-      {/* 03 / Inside KumbhAI */}
       <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
         <div className="mx-auto max-w-7xl border-t border-line pt-12">
 
-          <div className="mb-12 grid gap-6 md:grid-cols-[0.3fr_0.7fr]">
-
-            <div>
-              <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                03 / Inside KumbhAI
-              </p>
-            </div>
-
+          <div className="mb-12 grid gap-6">
             <div>
               <h2 className="font-display text-4xl text-charcoal md:text-5xl">
                 Designed for people,
@@ -350,18 +328,10 @@ function KumbhAI() {
         </div>
       </section>
 
-      {/* 04 / Technology */}
       <section className="px-6 pb-20 md:px-10 md:pb-28 lg:px-16">
         <div className="mx-auto max-w-7xl border-t border-line pt-12">
 
-          <div className="grid gap-10 md:grid-cols-[0.3fr_0.7fr]">
-
-            <div>
-              <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                04 / Technology
-              </p>
-            </div>
-
+          <div className="grid gap-10">
             <div>
               <h2 className="font-display text-4xl text-charcoal md:text-5xl">
                 The stack behind
@@ -418,18 +388,10 @@ function KumbhAI() {
         </div>
       </section>
 
-      {/* 05 / Explore */}
       <section className="px-6 pb-24 md:px-10 md:pb-32 lg:px-16">
         <div className="mx-auto max-w-7xl border-t border-line pt-12">
 
-          <div className="grid gap-10 md:grid-cols-[0.3fr_0.7fr]">
-
-            <div>
-              <p className="text-xs tracking-[0.18em] text-muted uppercase">
-                05 / Explore
-              </p>
-            </div>
-
+          <div className="grid gap-10">
             <div>
               <h2 className="font-display text-4xl text-charcoal md:text-6xl">
                 See KumbhAI

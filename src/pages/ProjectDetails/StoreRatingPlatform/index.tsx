@@ -22,17 +22,7 @@ function StoreRatingPlatform() {
           </motion.div>
 
           {/* Project Header */}
-          <div className="mt-16 grid gap-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                02 / Assessment Project
-              </p>
-            </motion.div>
-
+          <div className="mt-16 grid gap-10 md:gap-16">
             <div>
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
@@ -159,14 +149,8 @@ function StoreRatingPlatform() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16"
+            className="mt-20 grid gap-10 border-t border-line pt-10 md:gap-16"
           >
-            <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                03 / Overview
-              </p>
-            </div>
-
             <div className="max-w-3xl">
               <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                 A role-based platform built around store ratings.
@@ -199,14 +183,8 @@ function StoreRatingPlatform() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16"
+            className="mt-20 grid gap-10 border-t border-line pt-10 md:gap-16"
           >
-            <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                04 / Core features
-              </p>
-            </div>
-
             <div className="grid gap-8 sm:grid-cols-2">
               <div>
                 <p className="font-display text-2xl text-charcoal">
@@ -255,14 +233,8 @@ function StoreRatingPlatform() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16"
+            className="mt-20 grid gap-10 border-t border-line pt-10 md:gap-16"
           >
-            <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                05 / Tech stack
-              </p>
-            </div>
-
             <div>
               <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                 A practical full-stack setup.

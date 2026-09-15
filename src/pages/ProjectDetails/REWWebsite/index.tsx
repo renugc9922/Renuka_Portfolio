@@ -24,17 +24,7 @@ function REWWebsite() {
           </motion.div>
 
           {/* Project Header */}
-          <div className="mt-16 grid gap-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                01 / Web Project
-              </p>
-            </motion.div>
-
+          <div className="mt-16 grid gap-10 md:gap-16">
             <div>
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
@@ -98,14 +88,8 @@ function REWWebsite() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16"
+            className="mt-20 grid gap-10 border-t border-line pt-10 md:gap-16"
           >
-            <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                02 / Overview
-              </p>
-            </div>
-
             <div className="max-w-3xl">
               <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                 A digital presence built around the company.
@@ -141,11 +125,7 @@ function REWWebsite() {
             className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-2 md:gap-16"
           >
             <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                03 / Goal
-              </p>
-
-              <h2 className="mt-5 font-display text-3xl leading-tight text-charcoal md:text-4xl">
+              <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                 Create a clear and professional online presence.
               </h2>
 
@@ -157,11 +137,7 @@ function REWWebsite() {
             </div>
 
             <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                04 / My approach
-              </p>
-
-              <h2 className="mt-5 font-display text-3xl leading-tight text-charcoal md:text-4xl">
+              <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                 Turning information into a simple digital experience.
               </h2>
 
@@ -181,13 +157,7 @@ function REWWebsite() {
             transition={{ duration: 0.8 }}
             className="mt-20"
           >
-            <div className="mb-8 grid gap-8 md:grid-cols-[0.35fr_0.65fr] md:gap-16">
-              <div>
-                <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                  05 / Inside the website
-                </p>
-              </div>
-
+            <div className="mb-8 grid gap-8 md:gap-16">
               <div>
                 <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                   Designed to showcase real engineering work.
@@ -216,14 +186,8 @@ function REWWebsite() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-[0.35fr_0.65fr] md:gap-16"
+            className="mt-20 grid gap-10 border-t border-line pt-10 md:gap-16"
           >
-            <div>
-              <p className="text-sm tracking-[0.18em] text-muted uppercase">
-                06 / Tech stack
-              </p>
-            </div>
-
             <div>
               <h2 className="font-display text-3xl leading-tight text-charcoal md:text-4xl">
                 Built with a simple, practical web stack.
