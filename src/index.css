@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "DM Serif Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-ivory: #faf8f5;
+  --color-cream: #f3eee9;
+  --color-blush: #d9a7b0;
+  --color-rose: #b97886;
+  --color-charcoal: #242222;
+  --color-muted: #6f6865;
+  --color-line: #2422221a;
+}
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #242222;
+  background-color: #faf8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #faf8f5;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
