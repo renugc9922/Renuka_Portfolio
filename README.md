@@ -1,32 +1,60 @@
-# React + TypeScript + Vite
+# Renuka Chavan — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal developer portfolio showcasing my projects, technical interests, and experience in software development.
 
-Currently, two official plugins are available:
+**Portfolio Website:** https://renukachavanportfolio.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+I am a Computer Science and Engineering student specializing in Artificial Intelligence and Data Science, interested in building practical web applications and exploring AI-powered solutions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio brings together selected projects and provides a simple way to explore my work and connect with me.
 
-## Expanding the Oxlint configuration
+## Highlights
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+- Personal introduction and developer profile
+- Selected academic and personal projects
+- Technical skills and areas of interest
+- Experience and achievements
+- Contact and professional links
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Technology Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Router
+
+## Run Locally
+
+### Prerequisites
+- Node.js
+- npm
+
+### Setup
+
+```bash
+git clone https://github.com/renugc9922/Renuka_Portfolio.git
+cd Renuka_Portfolio
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deployment
+
+The portfolio is deployed on Netlify:
+
+https://renukachavanportfolio.netlify.app/
+
+---
+
+**Designed and developed by Renuka Chavan.**
