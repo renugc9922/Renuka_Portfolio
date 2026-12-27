@@ -1,16 +1,24 @@
-# Renuka Chavan — Developer Portfolio
+<div align="center">
+
+# Renuka Chavan | Developer Portfolio
+
+*Personal portfolio • Projects • Skills • Experience*
+
+![Project](https://img.shields.io/badge/Project-Documentation-F4A7B9?style=for-the-badge) ![Theme](https://img.shields.io/badge/Theme-Soft%20Pink%20%26%20Beige-F6E8DC?style=for-the-badge)
+
+</div>
+
+---
+
+## 🌸 About
 
 A personal developer portfolio showcasing my projects, technical interests, and experience in software development.
 
-**Portfolio Website:** https://renukachavanportfolio.netlify.app/
-
-## About
-
 I am a Computer Science and Engineering student specializing in Artificial Intelligence and Data Science, interested in building practical web applications and exploring AI-powered solutions.
 
-This portfolio brings together selected projects and provides a simple way to explore my work and connect with me.
+**[Explore the Live Portfolio](https://renukachavanportfolio.netlify.app/)**
 
-## Highlights
+## ✨ Portfolio Highlights
 
 - Personal introduction and developer profile
 - Selected academic and personal projects
@@ -18,22 +26,13 @@ This portfolio brings together selected projects and provides a simple way to ex
 - Experience and achievements
 - Contact and professional links
 
-## Technology Stack
+## 🛠️ Tech Stack
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- Framer Motion
-- React Router
+React · TypeScript · Vite · Tailwind CSS · Framer Motion · React Router
 
-## Run Locally
+## 🚀 Getting Started
 
-### Prerequisites
-- Node.js
-- npm
-
-### Setup
+**Prerequisites:** Node.js and npm.
 
 ```bash
 git clone https://github.com/renugc9922/Renuka_Portfolio.git
@@ -42,19 +41,16 @@ npm install
 npm run dev
 ```
 
-### Build for Production
+Create a production build with `npm run build` and preview it using `npm run preview`.
 
-```bash
-npm run build
-npm run preview
-```
+## 🌐 Deployment
 
-## Deployment
+Hosted on Netlify: [renukachavanportfolio.netlify.app](https://renukachavanportfolio.netlify.app/)
 
-The portfolio is deployed on Netlify:
+## 👩‍💻 Developer
 
-https://renukachavanportfolio.netlify.app/
+Designed and developed by **Renuka Chavan**.
 
 ---
 
-**Designed and developed by Renuka Chavan.**
+<div align="center">*Made with curiosity, creativity, and code.* 🌷</div>
